@@ -15,6 +15,10 @@ short_description: Free, private speech-to-text in 99 languages
 
 > Turn voice into text in 99 languages — offline, private, free.
 
+[![Open in HF Spaces](https://img.shields.io/badge/🤗-Open%20in%20Spaces-blue)](https://huggingface.co/spaces/Alok82960/speech-to-text)
+[![GitHub](https://img.shields.io/badge/GitHub-source-181717?logo=github)](https://github.com/Alok82960/speech-to-text)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A clean, deployable web app that converts speech to text using OpenAI's
 Whisper model (via Faster-Whisper). Upload audio or video, or record from
 your microphone. Runs fully offline after the first model download.
