@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.vscode/
+.idea/
+transcripts/
+.gradio/
+models/
+*.log
+.DS_Store
+Thumbs.db
